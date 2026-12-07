@@ -1,124 +1,407 @@
+
 <!DOCTYPE html>
 <html lang="id">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Tama Tara Photo | Photography Studio</title>
-<meta name="description" content="Tama Tara Photo - Wedding, prewedding, portrait dan event photography.">
+<meta name="theme-color" content="#090909">
+<title>Tama Tara Photo | Professional Photography</title>
+<meta name="description" content="Tama Tara Photo - Professional photography for weddings, portraits, events, products and life's special moments.">
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
 <style>
+:root {
+ --black:#090909;
+ --dark:#121212;
+ --gold:#c8a96b;
+ --white:#f7f4ed;
+ --muted:#aaa49a;
+}
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{background:#111;color:#fff;font-family:Arial,sans-serif}
-header{padding:25px 7%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #333}
-.logo{font-family:Georgia,serif;font-size:25px;letter-spacing:2px;color:#d6b878}
-nav a{color:#fff;text-decoration:none;margin-left:22px;font-size:13px}
-.hero{min-height:85vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:40px 20px;background:linear-gradient(#0009,#0009),url('https://images.unsplash.com/photo-1519741497674-611481863552?w=1800') center/cover}
-.hero h1{font-family:Georgia,serif;font-size:clamp(42px,8vw,85px);font-weight:400}
-.hero p{color:#ddd;letter-spacing:3px;margin:22px 0}
-.btn{display:inline-block;padding:15px 30px;border:1px solid #d6b878;color:#d6b878;text-decoration:none;margin-top:15px}
-section{padding:85px 7%}
-.heading{text-align:center;margin-bottom:45px}
-.heading small{color:#d6b878;letter-spacing:4px}
-.heading h2{font:40px Georgia,serif;margin-top:12px}
-.about{text-align:center;max-width:750px;margin:auto;color:#bbb;line-height:1.9}
-.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
-.gallery img{width:100%;height:330px;object-fit:cover;transition:.4s}
-.gallery img:hover{transform:scale(1.02)}
-.services{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.service{border:1px solid #39332a;padding:35px 20px;text-align:center}
-.service h3{color:#d6b878;font:25px Georgia,serif;margin-bottom:15px}
-.service p{color:#aaa;line-height:1.7}
-.contact{text-align:center;background:#1b1b1b}
-.contact p{color:#bbb;margin:20px 0}
-footer{text-align:center;padding:30px;color:#777;border-top:1px solid #333;font-size:13px}
-@media(max-width:650px){
-header{flex-direction:column;gap:18px}
-nav a{margin:0 7px;font-size:12px}
-.gallery{grid-template-columns:repeat(2,1fr)}
-.gallery img{height:210px}
-.services{grid-template-columns:1fr}
-section{padding:65px 5%}
+body{
+ background:var(--black);
+ color:var(--white);
+ font-family:Montserrat,sans-serif;
+}
+a{text-decoration:none;color:inherit}
+img{display:block;width:100%;object-fit:cover}
+.container{width:88%;max-width:1250px;margin:auto}
+
+/* NAVIGATION */
+header{
+ position:absolute;top:0;width:100%;z-index:10;
+ padding:25px 0;border-bottom:1px solid #ffffff20;
+}
+.nav{
+ display:flex;align-items:center;
+ justify-content:space-between;
+}
+.logo{
+ color:var(--gold);
+ font:600 28px 'Cormorant Garamond',serif;
+ letter-spacing:3px;
+}
+nav{display:flex;gap:28px}
+nav a{
+ font-size:10px;letter-spacing:2px;
+ transition:.3s;
+}
+nav a:hover{color:var(--gold)}
+.menu-btn{display:none;background:none;border:0;color:white;font-size:26px}
+
+/* HERO */
+.hero{
+ min-height:780px;height:100vh;
+ display:flex;align-items:center;justify-content:center;
+ text-align:center;
+ background:
+ linear-gradient(#0008,#000b),
+ url('https://images.unsplash.com/photo-1519741497674-611481863552?w=2000') center/cover;
+}
+.hero-content{padding:100px 15px 20px}
+.eyebrow{
+ color:var(--gold);letter-spacing:5px;
+ font-size:11px;text-transform:uppercase;
+}
+.hero h1{
+ font:400 clamp(55px,9vw,105px)/.95 'Cormorant Garamond',serif;
+ margin:30px 0;
+}
+.hero p{
+ color:#ddd;font-size:12px;
+ letter-spacing:3px;line-height:2;
+}
+.gold-btn{
+ display:inline-block;
+ border:1px solid var(--gold);
+ color:var(--gold);
+ padding:17px 34px;
+ margin-top:35px;
+ font-size:10px;letter-spacing:3px;
+ transition:.3s;
+}
+.gold-btn:hover{background:var(--gold);color:#090909}
+
+/* SECTION */
+section{padding:105px 0}
+.section-head{text-align:center;margin-bottom:55px}
+.section-head span{
+ color:var(--gold);font-size:10px;letter-spacing:5px;
+}
+.section-head h2{
+ font:400 clamp(38px,6vw,60px) 'Cormorant Garamond',serif;
+ margin-top:15px;
+}
+.section-head p{
+ color:var(--muted);font-size:12px;
+ margin-top:15px;line-height:1.8;
+}
+
+/* ABOUT */
+.about-grid{
+ display:grid;grid-template-columns:1fr 1fr;
+ align-items:center;gap:65px;
+}
+.about-image img{height:540px}
+.about-text h2{
+ font:400 53px 'Cormorant Garamond',serif;
+ margin:20px 0;
+}
+.about-text p{
+ color:var(--muted);font-size:13px;
+ line-height:2.1;margin-bottom:15px;
+}
+
+/* PORTFOLIO */
+.portfolio{background:var(--dark)}
+.gallery{
+ display:grid;
+ grid-template-columns:repeat(3,1fr);
+ gap:16px;
+}
+.gallery-item{position:relative;overflow:hidden}
+.gallery-item img{
+ height:340px;transition:transform .6s;
+}
+.gallery-item:hover img{transform:scale(1.07)}
+.gallery-item div{
+ position:absolute;bottom:0;left:0;width:100%;
+ padding:30px 18px 18px;
+ background:linear-gradient(transparent,#000c);
+}
+.gallery-item h3{
+ font:400 25px 'Cormorant Garamond',serif;
+}
+.gallery-item span{
+ font-size:9px;color:var(--gold);
+ letter-spacing:3px;
+}
+
+/* SERVICES */
+.services{
+ display:grid;grid-template-columns:repeat(3,1fr);
+ gap:20px;
+}
+.service{
+ border:1px solid #393124;
+ padding:38px 25px;
+ text-align:center;
+ transition:.3s;
+}
+.service:hover{
+ border-color:var(--gold);
+ transform:translateY(-5px);
+}
+.service .number{
+ color:var(--gold);font:30px 'Cormorant Garamond',serif;
+}
+.service h3{
+ font:400 27px 'Cormorant Garamond',serif;
+ margin:18px 0;
+}
+.service p{
+ color:var(--muted);font-size:11px;line-height:2;
+}
+
+/* BOOKING */
+.booking{
+ text-align:center;
+ background:linear-gradient(#0009,#000b),
+ url('https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=1800') center/cover;
+}
+.booking h2{
+ font:400 clamp(45px,7vw,75px) 'Cormorant Garamond',serif;
+ margin:20px 0;
+}
+.booking p{color:#ddd;font-size:12px;line-height:2}
+
+/* CONTACT */
+.contact-grid{
+ display:grid;grid-template-columns:repeat(3,1fr);
+ gap:20px;text-align:center;
+}
+.contact-item{padding:25px}
+.contact-item h3{
+ color:var(--gold);
+ font:400 24px 'Cormorant Garamond',serif;
+ margin-bottom:12px;
+}
+.contact-item p{font-size:11px;color:var(--muted);line-height:2}
+
+/* FOOTER */
+footer{
+ background:#050505;text-align:center;
+ padding:55px 15px 30px;
+ border-top:1px solid #29231a;
+}
+.footer-logo{
+ font:600 35px 'Cormorant Garamond',serif;
+ color:var(--gold);letter-spacing:4px;
+}
+footer p{color:#777;font-size:10px;margin-top:18px;line-height:2}
+.footer-links{margin:25px 0}
+.footer-links a{
+ color:var(--gold);font-size:10px;
+ margin:0 12px;letter-spacing:2px;
+}
+
+@media(max-width:700px){
+ header{padding:20px 0}
+ .logo{font-size:22px}
+ nav{gap:12px}
+ nav a{font-size:8px;letter-spacing:1px}
+ .hero{min-height:700px}
+ section{padding:75px 0}
+ .about-grid{grid-template-columns:1fr;gap:30px}
+ .about-image img{height:350px}
+ .about-text h2{font-size:43px}
+ .gallery{grid-template-columns:repeat(2,1fr);gap:9px}
+ .gallery-item img{height:220px}
+ .gallery-item h3{font-size:20px}
+ .services{grid-template-columns:1fr}
+ .contact-grid{grid-template-columns:1fr}
 }
 </style>
 </head>
+
 <body>
 
 <header>
+<div class="container nav">
 <div class="logo">TAMA TARA PHOTO</div>
 <nav>
 <a href="#home">HOME</a>
 <a href="#about">ABOUT</a>
-<a href="#gallery">GALLERY</a>
+<a href="#portfolio">PORTFOLIO</a>
+<a href="#services">SERVICES</a>
 <a href="#contact">CONTACT</a>
 </nav>
+</div>
 </header>
 
+<!-- HERO -->
 <div class="hero" id="home">
-<div>
-<p>CAPTURING YOUR PRECIOUS MOMENTS</p>
-<h1>Every Moment<br>Has a Story</h1>
-<p>TAMA TARA PHOTO</p>
-<a href="#gallery" class="btn">EXPLORE OUR WORK</a>
+<div class="hero-content">
+<div class="eyebrow">Professional Photography Studio</div>
+<h1>Every Moment<br>Has A Story</h1>
+<p>CAPTURING BEAUTY · CREATING MEMORIES</p>
+<a href="#portfolio" class="gold-btn">EXPLORE OUR PORTFOLIO</a>
 </div>
 </div>
 
+<!-- ABOUT -->
 <section id="about">
-<div class="heading">
-<small>WELCOME TO</small>
-<h2>Tama Tara Photo</h2>
+<div class="container about-grid">
+<div class="about-image">
+<img src="https://images.unsplash.com/photo-1537633552985-df8429e8048b?w=1000" alt="Photography">
 </div>
-<div class="about">
-<p>Kami mengabadikan setiap momen berharga dalam karya fotografi yang indah dan penuh cerita. Dari wedding, prewedding, portrait hingga berbagai acara spesial, setiap foto memiliki kenangan yang tak terlupakan.</p>
+<div class="about-text">
+<div class="eyebrow">OUR STORY</div>
+<h2>More Than Just A Photograph</h2>
+<p>Selamat datang di Tama Tara Photo. Kami percaya setiap momen memiliki cerita yang layak untuk dikenang.</p>
+<p>Melalui seni fotografi, kami mengabadikan keindahan, emosi, dan cerita dalam setiap frame.</p>
+<p>Wedding, prewedding, portrait, graduation, family, event, hingga commercial photography. Kami hadir untuk setiap momen berharga Anda.</p>
+<a href="#contact" class="gold-btn">GET IN TOUCH</a>
+</div>
 </div>
 </section>
 
-<section id="gallery">
-<div class="heading">
-<small>OUR PORTFOLIO</small>
-<h2>Selected Moments</h2>
+<!-- PORTFOLIO -->
+<section class="portfolio" id="portfolio">
+<div class="container">
+<div class="section-head">
+<span>OUR SELECTED WORKS</span>
+<h2>Visual Stories</h2>
+<p>Every frame tells a beautiful story.</p>
 </div>
 <div class="gallery">
+
+<div class="gallery-item">
 <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=700" alt="Wedding">
-<img src="https://images.unsplash.com/photo-1537633552985-df8429e8048b?w=700" alt="Wedding couple">
-<img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=700" alt="Wedding">
+<div><span>01 / WEDDING</span><h3>Wedding Photography</h3></div>
+</div>
+
+<div class="gallery-item">
 <img src="https://images.unsplash.com/photo-1532712938310-34cb3982ef74?w=700" alt="Prewedding">
-<img src="https://images.unsplash.com/photo-1523438885200-e635ba2c371e?w=700" alt="Wedding moment">
-<img src="https://images.unsplash.com/photo-1520857014576-2c4f4c972b57?w=700" alt="Photography">
+<div><span>02 / LOVE STORY</span><h3>Prewedding</h3></div>
+</div>
+
+<div class="gallery-item">
+<img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=700" alt="Portrait">
+<div><span>03 / PORTRAIT</span><h3>Portrait Session</h3></div>
+</div>
+
+<div class="gallery-item">
+<img src="https://images.unsplash.com/photo-1527529482837-4698179dc6ce?w=700" alt="Event">
+<div><span>04 / EVENT</span><h3>Event Photography</h3></div>
+</div>
+
+<div class="gallery-item">
+<img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?w=700" alt="Family">
+<div><span>05 / FAMILY</span><h3>Family Moments</h3></div>
+</div>
+
+<div class="gallery-item">
+<img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=700" alt="Product">
+<div><span>06 / COMMERCIAL</span><h3>Product Photography</h3></div>
+</div>
+
+</div>
 </div>
 </section>
 
-<section id="about">
-<div class="heading">
-<small>WHAT WE OFFER</small>
+<!-- SERVICES -->
+<section id="services">
+<div class="container">
+<div class="section-head">
+<span>WHAT WE DO</span>
 <h2>Our Services</h2>
+<p>Photography for every story and every occasion.</p>
 </div>
 <div class="services">
 <div class="service">
-<h3>Wedding</h3>
-<p>Mengabadikan momen istimewa pernikahanmu dengan penuh cerita.</p>
+<div class="number">01</div>
+<h3>Wedding & Prewedding</h3>
+<p>Mengabadikan kisah cinta dan momen pernikahan yang istimewa.</p>
 </div>
 <div class="service">
-<h3>Prewedding</h3>
-<p>Foto romantis untuk menyimpan kisah cinta sebelum hari bahagia.</p>
+<div class="number">02</div>
+<h3>Portrait & Graduation</h3>
+<p>Potret personal, wisuda, dan momen pencapaian hidup.</p>
 </div>
 <div class="service">
-<h3>Portrait & Event</h3>
-<p>Potret personal dan dokumentasi acara dengan hasil profesional.</p>
+<div class="number">03</div>
+<h3>Family Photography</h3>
+<p>Kenangan indah bersama keluarga tercinta.</p>
+</div>
+<div class="service">
+<div class="number">04</div>
+<h3>Event Photography</h3>
+<p>Dokumentasi acara, gathering, dan perayaan spesial.</p>
+</div>
+<div class="service">
+<div class="number">05</div>
+<h3>Product Photography</h3>
+<p>Visual produk profesional untuk kebutuhan bisnis dan promosi.</p>
+</div>
+<div class="service">
+<div class="number">06</div>
+<h3>Creative Photography</h3>
+<p>Sesi foto kreatif sesuai konsep dan kebutuhan Anda.</p>
+</div>
 </div>
 </div>
 </section>
 
-<section class="contact" id="contact">
-<div class="heading">
-<small>LET'S CREATE MEMORIES</small>
-<h2>Book Your Session</h2>
+<!-- BOOKING -->
+<section class="booking">
+<div class="container">
+<div class="eyebrow">LET'S MAKE MEMORIES</div>
+<h2>Your Story Deserves<br>To Be Captured</h2>
+<p>Setiap momen berharga dimulai dengan sebuah cerita.<br>Mari abadikan cerita Anda bersama kami.</p>
+<a href="#contact" class="gold-btn">BOOK YOUR SESSION</a>
 </div>
-<p>Abadikan momen terbaikmu bersama Tama Tara Photo.</p>
-<a class="btn" href="https://wa.me/62XXXXXXXXXX">CONTACT VIA WHATSAPP</a>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<div class="container">
+<div class="section-head">
+<span>CONTACT US</span>
+<h2>Let's Connect</h2>
+<p>Hubungi kami untuk konsultasi dan informasi pemesanan.</p>
+</div>
+<div class="contact-grid">
+<div class="contact-item">
+<h3>WhatsApp</h3>
+<p>Booking dan konsultasi sesi fotografi.</p>
+</div>
+<div class="contact-item">
+<h3>Instagram</h3>
+<p>Temukan karya dan cerita fotografi kami.</p>
+</div>
+<div class="contact-item">
+<h3>Photography</h3>
+<p>Wedding · Portrait · Event · Commercial</p>
+</div>
+</div>
+<div style="text-align:center">
+<a class="gold-btn" href="https://wa.me/62XXXXXXXXXX">CONTACT VIA WHATSAPP</a>
+</div>
+</div>
 </section>
 
 <footer>
-© 2026 Tama Tara Photo. All Rights Reserved.
+<div class="footer-logo">TAMA TARA PHOTO</div>
+<div class="footer-links">
+<a href="#home">HOME</a>
+<a href="#portfolio">PORTFOLIO</a>
+<a href="#contact">CONTACT</a>
+</div>
+<p>CAPTURING BEAUTY · CREATING MEMORIES</p>
+<p>© 2026 TAMA TARA PHOTO. ALL RIGHTS RESERVED.</p>
 </footer>
 
 </body>
