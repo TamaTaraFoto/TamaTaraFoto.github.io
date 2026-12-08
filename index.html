@@ -481,6 +481,92 @@
         padding-top: 135px;
       }
     }
+    
+/* LUXURY PORTFOLIO */
+.gallery-luxury {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+  margin-top: 45px;
+}
+
+.gallery-luxury .gallery-item {
+  position: relative;
+  height: 390px;
+  overflow: hidden;
+  border: 1px solid #c5a45a35;
+  background: #111;
+  cursor: pointer;
+}
+
+.gallery-luxury .gallery-featured {
+  grid-column: span 2;
+  height: 540px;
+}
+
+.gallery-luxury .gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform .8s ease;
+}
+
+.gallery-luxury .gallery-item:hover img {
+  transform: scale(1.06);
+}
+
+.gallery-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 35px;
+  background: linear-gradient(
+    to top,
+    rgba(0,0,0,.88),
+    rgba(0,0,0,.12) 65%,
+    transparent
+  );
+  transition: background .4s ease;
+}
+
+.gallery-overlay span {
+  color: #d4b36a;
+  font-size: 10px;
+  letter-spacing: 3px;
+  margin-bottom: 10px;
+}
+
+.gallery-overlay h3 {
+  color: #fff;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 32px;
+  font-weight: 500;
+  margin: 0;
+}
+
+@media (max-width: 600px) {
+  .gallery-luxury {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .gallery-luxury .gallery-item,
+  .gallery-luxury .gallery-featured {
+    grid-column: span 1;
+    height: 320px;
+  }
+
+  .gallery-overlay {
+    padding: 22px;
+  }
+
+  .gallery-overlay h3 {
+    font-size: 27px;
+  }
+}
   </style>
 </head>
 
@@ -527,49 +613,68 @@
       </div>
     </section>
 
-    <section class="portfolio" id="portfolio">
-      <div class="container">
-        <div class="section-head">
-          <span>KARYA PILIHAN</span>
-          <h2>Cerita dalam Gambar</h2>
-          <p>Setiap bingkai menyimpan cerita yang berharga.</p>
-        </div>
+    
+<section class="portfolio" id="portfolio">
+  <div class="container">
+    <div class="section-head">
+      <span>KARYA PILIHAN</span>
+      <h2>Setiap Foto Punya Cerita</h2>
+      <p>Mengabadikan momen berharga menjadi kenangan yang abadi.</p>
+    </div>
 
-        <div class="gallery">
+    <div class="gallery gallery-luxury">
 
-          <div class="gallery-item">
-            <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=700" alt="Contoh fotografi pernikahan" loading="lazy">
-            <div><span>01 / PERNIKAHAN</span><h3>Fotografi Wedding</h3></div>
-          </div>
-
-          <div class="gallery-item">
-            <img src="https://images.unsplash.com/photo-1532712938310-34cb3982ef74?w=700" alt="Contoh fotografi prewedding" loading="lazy">
-            <div><span>02 / KISAH CINTA</span><h3>Fotografi Prewedding</h3></div>
-          </div>
-
-          <div class="gallery-item">
-            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=700" alt="Contoh fotografi portrait" loading="lazy">
-            <div><span>03 / POTRET</span><h3>Fotografi Portrait</h3></div>
-          </div>
-
-          <div class="gallery-item">
-            <img src="https://images.unsplash.com/photo-1527529482837-4698179dc6ce?w=700" alt="Contoh fotografi acara" loading="lazy">
-            <div><span>04 / ACARA</span><h3>Fotografi Event</h3></div>
-          </div>
-
-          <div class="gallery-item">
-            <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?w=700" alt="Contoh fotografi keluarga" loading="lazy">
-            <div><span>05 / KELUARGA</span><h3>Momen Keluarga</h3></div>
-          </div>
-
-          <div class="gallery-item">
-            <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=700" alt="Contoh fotografi produk" loading="lazy">
-            <div><span>06 / KOMERSIAL</span><h3>Fotografi Produk</h3></div>
-          </div>
-
+      <div class="gallery-item gallery-featured">
+        <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=1200" alt="Fotografi pernikahan">
+        <div class="gallery-overlay">
+          <span>01 / WEDDING</span>
+          <h3>Wedding Photography</h3>
         </div>
       </div>
-    </section>
+
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1532712938310-34cb3982ef74?w=900" alt="Fotografi prewedding">
+        <div class="gallery-overlay">
+          <span>02 / LOVE STORY</span>
+          <h3>Prewedding</h3>
+        </div>
+      </div>
+
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=900" alt="Fotografi portrait">
+        <div class="gallery-overlay">
+          <span>03 / PORTRAIT</span>
+          <h3>Portrait Photography</h3>
+        </div>
+      </div>
+
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1527529482837-4698179dc6ce?w=900" alt="Fotografi event">
+        <div class="gallery-overlay">
+          <span>04 / MOMENTS</span>
+          <h3>Event Photography</h3>
+        </div>
+      </div>
+
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?w=900" alt="Fotografi keluarga">
+        <div class="gallery-overlay">
+          <span>05 / FAMILY</span>
+          <h3>Family Moments</h3>
+        </div>
+      </div>
+
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=900" alt="Fotografi produk">
+        <div class="gallery-overlay">
+          <span>06 / COMMERCIAL</span>
+          <h3>Product Photography</h3>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
 
     <section id="services">
       <div class="container">
